@@ -1,0 +1,4 @@
+# OpenAI Agents SDK 学习项目依赖
+openai-agents==0.17.4
+python-dotenv>=1.0.0
+pydantic>=2.0
